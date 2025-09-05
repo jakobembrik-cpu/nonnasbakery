@@ -1,0 +1,183 @@
+body {
+    background-color: rgb(252, 230, 204);
+}
+
+@keyframes ScaleText {
+    from {
+        font-size: 30px;
+    }
+    to {
+        font-size: 35px;
+    }
+}
+@keyframes ScaleTextDown {
+    from {
+        font-size: 35px;
+    }
+    to {
+        font-size: 30px;
+    }
+}
+
+.TopFlex {
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    flex-basis: 450px;
+    background-color: rgb(156, 114, 60);
+    border-radius: 5px;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(241, 198, 119);
+    font-size: 15px;
+    box-shadow: 5px 5px 5px rgb(rgb(0, 0, 0), green, blue);
+}
+
+#Header {
+    display: flex;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(137, 92, 25);
+}
+
+#Home:hover {
+    animation: ScaleText 0.5s forwards;
+}
+#Home:not(:hover) {
+    animation: ScaleTextDown 0.5s forwards;
+}
+#Menu:hover {
+    animation: ScaleText 0.5s forwards;
+}
+#Menu:not(:hover) {
+    animation: ScaleTextDown 0.5s forwards;
+}
+#Pastries:hover {
+    animation: ScaleText 0.5s forwards;
+}
+#Pastries:not(:hover) {
+    animation: ScaleTextDown 0.5s forwards;
+}
+#Contact:hover {
+    animation: ScaleText 0.5s forwards;
+}
+#Contact:not(:hover) {
+    animation: ScaleTextDown 0.5s forwards;
+}
+
+#Menu {
+    background: none;
+    border: none;
+    color: rgb(241, 198, 119);
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+#Home {
+    color: rgb(241, 198, 119);
+    background: none;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+#Pastries {
+    color: rgb(241, 198, 119);
+    background: none;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+#Contact {
+    color: rgb(241, 198, 119);
+    background: none;
+    border: none;
+    font-family: Arial, Helvetica, sans-serif;
+    font-weight: bold;
+}
+
+.Home {
+    display: block;
+    justify-content: center;
+    font-family: Arial, Helvetica, sans-serif;
+    color: rgb(137, 92, 25);
+    text-align: center;
+}
+.Home h2{
+    background-color: rgb(246, 177, 120);
+    padding: 5px;
+    border-radius: 5px;
+}
+.Home img{
+    display: flex;
+    justify-content: center;
+    width: 600px;
+    border-radius: 15px;
+    filter: drop-shadow(5px 5px 8px rgb(0,0,0));
+    margin: auto;
+}
+
+
+.Menu {
+    display: none;
+    text-align: center;
+    background-color: rgb(156, 114, 60);
+    font-family: Arial, Helvetica, sans-serif;
+    height: 650px;
+    color: rgb(241, 198, 119);
+    border-radius: 5px;
+}
+.Pastries {
+    display: none;
+    text-align: center;
+    background-color: rgb(156, 114, 60);
+    font-family: Arial, Helvetica, sans-serif;
+    height: 650px;
+    color: rgb(241, 198, 119);
+    border-radius: 5px;
+}
+.Contact {
+    display: none;
+    text-align: center;
+    background-color: rgb(156, 114, 60);
+    font-family: Arial, Helvetica, sans-serif;
+    height: 650px;
+    color: rgb(241, 198, 119);
+    border-radius: 5px;
+}
+
+#desc {
+    background-color: rgb(200, 169, 127);
+    border-radius: 5px;
+}
+
+.footer {
+    position: fixed;
+     background-color: #413321;
+     height: 75px;
+     width: 100%;
+     left: 0;
+     bottom: 0;
+     text-align: center;
+     font-size: 8px;
+     color: #7b6d5b;
+     font-family: Arial, Helvetica, sans-serif;
+     font-weight: lighter;
+}
+
+.flexboximg  {
+    display: flex;
+    justify-content: space-between;
+    justify-content: center;
+    flex-direction: row;
+    max-width: auto;
+}
+
+.flexboximg img {
+    object-fit: co;
+    display: flex;
+    justify-content: space-evenly;
+    flex-direction: row;
+    max-width: 200px;
+    flex-basis: auto;
+    padding: 20px;
+    border-radius: 15%;
+    filter: drop-shadow(5px 5px 8px rgb(0,0,0));
+}
