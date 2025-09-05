@@ -23,7 +23,7 @@ body {
     display: flex;
     justify-content: space-evenly;
     flex-direction: row;
-    flex-basis: 450px;
+    flex-basis: 100%;
     background-color: rgb(156, 114, 60);
     border-radius: 5px;
     font-family: Arial, Helvetica, sans-serif;
@@ -110,7 +110,7 @@ body {
 .Home img{
     display: flex;
     justify-content: center;
-    width: 600px;
+    width: 40%;
     border-radius: 15px;
     margin: auto;
 }
@@ -176,9 +176,9 @@ body {
     display: flex;
     justify-content: space-evenly;
     flex-direction: row;
-    max-width: 200px;
-    flex-basis: auto;
-    padding: 20px;
+    max-width: 10%;
+    flex-basis: 100%;
+    padding: 10px;
     border-radius: 15%;
     filter: drop-shadow(5px 5px 8px rgb(0,0,0));
 }
